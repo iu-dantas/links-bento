@@ -18,6 +18,3 @@ Página de links pessoal em layout bento: perfil, contato, redes sociais, habili
 - `estilo.css`: visual e animações
 - `script.js`: relógio, rotação de palavras, efeito do cursor e inclinação
 
-## Pendências
-
-Preencha os links marcados com `TODO` no `index.html`: número do WhatsApp e URLs dos três sites.
