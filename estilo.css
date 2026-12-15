@@ -9,6 +9,8 @@
   --muted: rgba(245, 245, 245, .58);
   --lime: #CFE569;
   --lime-ink: #10120a;
+  --contact-bg: #CDE166;
+  --display: "Poppins", "Inter", system-ui, sans-serif;
   --radius: 24px;
   --gap: 12px;
   --ease: cubic-bezier(.22, 1, .36, 1);
@@ -239,6 +241,9 @@ a.card:active { transform: scale(.97) !important; transition-duration: .15s; }
 }
 @keyframes ping { to { transform: scale(3); opacity: 0; } }
 
+.profile h1, .contact h2, .project strong, .time {
+  font-family: var(--display);
+}
 .profile h1 {
   font-size: clamp(26px, 7vw, 34px);
   font-weight: 800;
@@ -303,15 +308,16 @@ a.card:active { transform: scale(.97) !important; transition-duration: .15s; }
   gap: 8px;
   min-height: 190px;
   padding: 0 20px 0 0;
-  background: var(--lime);
+  background: var(--contact-bg);
   color: var(--lime-ink);
   border-color: transparent;
 }
 .contact::before { background: radial-gradient(320px circle at var(--mx, 50%) var(--my, 50%), rgba(255, 255, 255, .45), transparent 50%); }
 .contact::after { display: none; }
 .memoji {
-  width: 52%;
-  max-width: 210px;
+  width: 50%;
+  max-width: 240px;
+  align-self: flex-end;
   height: auto;
   transform-origin: 60% 100%;
   transition: transform .6s var(--spring);
@@ -363,7 +369,7 @@ a.card:active { transform: scale(.97) !important; transition-duration: .15s; }
     padding: 0;
   }
   .contact-text { align-self: stretch; padding: 24px 22px 0; }
-  .memoji { width: 86%; margin: 0 auto; }
+  .memoji { width: 100%; max-width: none; margin: 0 auto -2px; }
 }
 
 /* ============ Relógio ============ */
