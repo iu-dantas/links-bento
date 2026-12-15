@@ -1,146 +1,149 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Perfil de Designer e Desenvolvedor</title>
-    <link rel="stylesheet" href="estilo.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Iury Dantas · Designer e Desenvolvedor</title>
+  <meta name="description" content="Iury Dantas: designer e desenvolvedor. Sites, landing pages e identidade visual. Veja meus projetos e fale comigo.">
+  <meta name="theme-color" content="#0b0b0b">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Iury Dantas · Designer e Desenvolvedor">
+  <meta property="og:description" content="Sites, landing pages e identidade visual. Veja meus projetos e fale comigo.">
+  <meta property="og:image" content="https://iu-dantas.github.io/links-bento/img/brand/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="./img/brand/favicon.png" sizes="64x64" type="image/png">
+  <link rel="icon" href="./img/brand/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="./img/brand/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..900&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./estilo.css">
+  <script src="./script.js" defer></script>
 </head>
 <body>
-    <div id="loading-screen">
-      <img id="loading-gif" src="./vid/IMG-7847-unscreen.gif" alt="Loading..."> 
-        <div id="loading-text"></div>
-        <div id="loading-bar"></div>
+  <div class="bg" aria-hidden="true">
+    <span class="blob blob-1"></span>
+    <span class="blob blob-2"></span>
+  </div>
+
+  <main class="bento" id="bento">
+
+    <!-- Perfil -->
+    <section class="card profile" style="--i:0" aria-label="Perfil">
+      <div class="avatar">
+        <img src="./img/info/avatar.webp" alt="Avatar 3D do Iury Dantas" width="480" height="480">
+      </div>
+      <div class="profile-text">
+        <span class="pill"><span class="dot"></span>Disponível para projetos</span>
+        <h1>Iury Dantas</h1>
+        <p class="role">
+          <span class="role-static">Eu faço</span>
+          <span class="rotator" aria-live="polite">
+            <span class="word is-on">sites</span>
+            <span class="word">landing pages</span>
+            <span class="word">identidade visual</span>
+            <span class="word">interfaces</span>
+          </span>
+        </p>
+        <div class="services" aria-label="Serviços">
+          <img src="./img/info/lamp.svg" alt="" title="Ideias">
+          <img src="./img/info/Design.svg" alt="" title="Design">
+          <img src="./img/info/Code.svg" alt="" title="Código">
+          <img src="./img/info/Analytics.svg" alt="" title="Resultados">
+          <img src="./img/info/Goal.svg" alt="" title="Metas">
+        </div>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <!-- TODO: troque 55SEUNUMERO pelo seu número com DDI e DDD, ex.: 5511999999999 -->
+    <a class="card contact" style="--i:1" href="https://wa.me/55SEUNUMERO?text=Ol%C3%A1%20Iury!%20Quero%20fazer%20um%20or%C3%A7amento." target="_blank" rel="noopener">
+      <img class="memoji" src="./img/info/contato.webp" alt="Iury fazendo o gesto de me liga" width="560" height="563">
+      <div class="contact-text">
+        <h2>Bora conversar?</h2>
+        <p>Faça seu orçamento pelo WhatsApp</p>
+        <span class="btn">Chamar agora <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </div>
+    </a>
+
+    <!-- Relógio / status -->
+    <div class="card clock" style="--i:2" aria-label="Horário local">
+      <span class="label">Horário local</span>
+      <time class="time" id="clock">--:--</time>
+      <span class="sub">Brasil · UTC−3</span>
     </div>
 
-    <header>
-        <div class="profile">
-            <div class="avatar">
-                <img src="./img/info/avatar.svg" alt="">
-            </div>
-            <div class="info">
-                <h1>Iury Dantas</h1>
-                <p>Designer e Desenvolvedor</p>
-                <div class="icon-services">
-                    <img src="/img/info/Lamp.svg" alt="lamp">
-                    <img src="./img/info/Design.svg" alt="design">
-                    <img src="./img/info/Code.svg" alt="code">
-                    <img src="./img/info/Analytics.svg" alt="Analytics">
-                    <img src="./img/info/Goal.svg" alt="goals">
-                </div>
-            </div>
-        </div>
-    </header>
-    
-    <main>
-        <section class="skills">
-            <h2>Habilidades</h2>
-                <div class="skills-grid">
-                    <a href="#" class="skills-icons"><img src="./img/skills/Html.svg" alt="HTML5"></a>
-                    <a href="#" class="skills-icons"><img src="./img/skills/CSS.svg" alt="CSS3"></a>
-                    <a href="#" class="skills-icons"><img src="./img/skills/JavaScript.svg" alt="JavaScript"></a>
-                    <a href="#" class="skills-icons"><img src="./img/skills/React.svg" alt="React"></a>
-                    <a href="#" class="skills-icons"><img src="./img/skills/GitHub.svg" alt="GitHub"></a>
-                    <a href="#" class="skills-icons"><img src="./img/skills/Figma.svg" alt="Figma"></a>
-                    <a href="#" class="skills-icons"><img src="./img/skills/WordPress.svg" alt="WordPress"></a>
-                </div>            
-        </section>
-        
-        <section class="links">
-            <a href="" class="links-area">
-                <img src="./img/links/ExternalLink.svg" alt="link">
-                Area de links
-            </a>
+    <!-- Projeto em destaque -->
+    <a class="card project" style="--i:3" href="https://www.planoseplantas.com.br/" target="_blank" rel="noopener">
+      <span class="label">Projeto recente</span>
+      <strong>Planos e Plantas</strong>
+      <span class="sub">planoseplantas.com.br</span>
+      <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+    </a>
 
-            <div class="social">
-                <div class="rede">
-                    <a href="https://www.instagram.com/iurycoding?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==">
-                        <img src="/img/links/Instagram.svg" alt="Instagram" class="default-img">
-                        <img src="/img/links/Instagram-click.svg" alt="Instagram" class="hover-img">
-                    </a>
-                </div>
-                <div class="rede">
-                    <a href="https://www.tiktok.com/@iurycoding?_t=8o3ZOQv15wT&_r=1">
-                        <img src="/img/links/TikTok.svg" alt="TikTok" class="default-img">
-                        <img src="/img/links/TikTok-click.svg" alt="TikTok" class="hover-img">
-                    </a>
-                </div>
-                <div class="rede">
-                    <a href="https://www.linkedin.com/in/iury-dantas-8a7aaa222">
-                        <img src="/img/links/LinkedIn.svg" alt="LinkedIn" class="default-img">
-                        <img src="/img/links/LinkedIn-click.svg" alt="LinkedIn" class="hover-img">
-                    </a>
-                </div>
-                <div class="rede">
-                    <a href="https://github.com/iu-dantas">
-                        <img src="/img/links/GitHub.svg" alt="GitHub" class="default-img">
-                        <img src="/img/links/GitHub-click.svg" alt="GitHub" class="hover-img">
-                    </a>
-                </div>
-            </div>
-        </section>
+    <!-- Redes -->
+    <a class="card social ig" style="--i:4" href="https://www.instagram.com/iurycoding" target="_blank" rel="noopener" aria-label="Instagram">
+      <img src="./img/links/Instagram.svg" alt=""><span>Instagram</span>
+    </a>
+    <a class="card social tt" style="--i:5" href="https://www.tiktok.com/@iurycoding" target="_blank" rel="noopener" aria-label="TikTok">
+      <img src="./img/links/TikTok.svg" alt=""><span>TikTok</span>
+    </a>
+    <a class="card social in" style="--i:6" href="https://www.linkedin.com/in/iury-dantas-8a7aaa222" target="_blank" rel="noopener" aria-label="LinkedIn">
+      <img src="./img/links/LinkedIn.svg" alt=""><span>LinkedIn</span>
+    </a>
+    <a class="card social gh" style="--i:7" href="https://github.com/iu-dantas" target="_blank" rel="noopener" aria-label="GitHub">
+      <img src="./img/links/GitHub.svg" alt=""><span>GitHub</span>
+    </a>
 
-        <section class="sites-grid">
-            <div class="sites">
-                <div class="site">
-                    <a href="">
-                        <img src="./img/links/Websitesite.svg" alt="agencia site">
-                        <p>Agência Site</p>
-                    </a>
-                </div>
-                <div class="site">
-                    <a href="">
-                        <img src="./img/links/Codesite.svg" alt="Web Portfolio">
-                        <p>Web Portfolio</p>
-                    </a>
-                </div>
-                <div class="site">
-                    <a href="">
-                        <img src="./img/links/Designsite.svg" alt="Design Portfolio">
-                        <p>Design Portfolio</p>
-                    </a>
-                </div>
-            </div>
+    <!-- Habilidades -->
+    <section class="card skills" style="--i:8" aria-label="Habilidades">
+      <h2 class="label">Habilidades</h2>
+      <div class="marquee">
+        <ul class="track">
+          <li><img src="./img/skills/html.svg" alt="">HTML</li>
+          <li><img src="./img/skills/css.svg" alt="">CSS</li>
+          <li><img src="./img/skills/javascript.svg" alt="">JavaScript</li>
+          <li><img src="./img/skills/react.svg" alt="">React</li>
+          <li><img src="./img/skills/figma.svg" alt="">Figma</li>
+          <li><img src="./img/skills/wordpress.svg" alt="">WordPress</li>
+          <li><img src="./img/skills/github.svg" alt="">GitHub</li>
+        </ul>
+      </div>
+    </section>
 
-            <div class="contact">
-                <a href="" class="contact">
-                    <img src="./img/links/contato.svg" alt="contato">
-                    <h3>Entre em contato!</h3>
-                    <h4>Faça seu orçamento</h4>
-                    <p>CLIQUE AQUI</p>
-                </a>
-            </div>
-        </section>
+    <!-- Portfólios -->
+    <nav class="card sites" style="--i:9" aria-label="Meus sites">
+      <h2 class="label">Meus sites</h2>
+      <a href="https://www.iurydev.com" target="_blank" rel="noopener" class="site-row">
+        <span class="site-icon"><img src="./img/links/websitesite.svg" alt=""></span>
+        <span class="site-name">Agência IuryDev<small>iurydev.com</small></span>
+        <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+      </a>
+      <a href="https://github.com/iu-dantas" target="_blank" rel="noopener" class="site-row">
+        <span class="site-icon"><img src="./img/links/Codesite.svg" alt=""></span>
+        <span class="site-name">Web Portfolio<small>Projetos no GitHub</small></span>
+        <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+      </a>
+      <a href="https://aquamarine-workshops-390172.framer.app" target="_blank" rel="noopener" class="site-row">
+        <span class="site-icon"><img src="./img/links/Designsite.svg" alt=""></span>
+        <span class="site-name">Design Portfolio<small>Portfólio no Framer</small></span>
+        <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+      </a>
+    </nav>
 
-        <div class="spotify">
-            <iframe style="border-radius:17px" src="https://open.spotify.com/embed/playlist/2OgJ1XUNTEv5Anoj9ihmtd?utm_source=generator" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
-        </div>
-    </main>
-    
-    <footer>
-    </footer>
+    <!-- Spotify -->
+    <section class="card spotify" style="--i:10" aria-label="Playlist">
+      <iframe title="Playlist no Spotify" src="https://open.spotify.com/embed/playlist/2OgJ1XUNTEv5Anoj9ihmtd?utm_source=generator&theme=0" width="100%" height="352" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    </section>
+  </main>
 
-    <script>
-        document.addEventListener("DOMContentLoaded", function() {
-            let width = 0;
-            let interval = setInterval(function() {
-                if (width >= 100) {
-                    clearInterval(interval);
-                    document.getElementById('loading-screen').style.opacity = 0;
-                    setTimeout(function() {
-                        document.getElementById('loading-screen').style.display = 'none';
-                    }, 500);
-                } else {
-                    width++;
-                    document.getElementById('loading-bar').style.width = width + '%';
-                    document.getElementById('loading-text').innerText = width + '%';
-                }
-            }, 10); 
-        });
-    </script>
+  <footer class="footer">
+    © <span id="year">2026</span> Iury Dantas · feito à mão com HTML, CSS e café
+  </footer>
 </body>
 </html>
-
