@@ -1,23 +1,23 @@
-# Página de Links Pessoal: Estilo Bento
+# Links Bento · Iury Dantas
 
----
+Página de links pessoal em layout bento: perfil, contato, redes sociais, habilidades, portfólios e playlist.
 
-## Visão Geral
+![Prévia](./img/brand/og-image.png)
 
-Este projeto é uma página de links pessoal inspirada no design tendência Bento. Foi projetada para mostrar o perfil, habilidades e links importantes de uma pessoa de maneira esteticamente agradável e organizada. O objetivo é criar uma página única que consolide todos os links pessoais e profissionais relevantes, facilitando para os visitantes encontrar e se conectar com você em várias plataformas.
+## Destaques
 
-### Protótipo
+- Grade bento responsiva (2 layouts: celular e desktop ≥ 900px)
+- Animações: entrada em cascata, luz e borda que seguem o cursor, inclinação 3D nos cards clicáveis, anel girando no avatar, palavras rotativas, marquee de habilidades, aceno do memoji
+- Respeita `prefers-reduced-motion`
+- Imagem de prévia (Open Graph) e favicon para compartilhar no WhatsApp/Instagram
+- HTML, CSS e JS puros, sem dependências
 
-![Design](./img/iPhone.png)
+## Arquivos
 
----
+- `index.html`: estrutura e conteúdo
+- `estilo.css`: visual e animações
+- `script.js`: relógio, rotação de palavras, efeito do cursor e inclinação
 
-## Funcionalidades
+## Pendências
 
-- **Seção de Perfil**: Exibe uma foto de perfil, nome, título e uma breve descrição ou icones.
-- **Seção de Habilidades**: Destaca as principais habilidades usando ícones reconhecíveis.
-- **Área de Links**: Uma seção dedicada para links importantes com ícones personalizados e animações.
-- **Ícones de Mídia Social**: Links facilmente acessíveis para várias plataformas de mídia social.
-- **Seção de Contato**: Inclui uma chamada para ação para que os visitantes entrem em contato.
-
----
+Preencha os links marcados com `TODO` no `index.html`: número do WhatsApp e URLs dos três sites.
