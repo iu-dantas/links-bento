@@ -18,3 +18,6 @@ Página de links pessoal em layout bento: perfil, contato, redes sociais, habili
 - `estilo.css`: visual e animações
 - `script.js`: relógio, rotação de palavras, efeito do cursor e inclinação
 
+## Pendências
+
+No `index.html`, troque `55SEUNUMERO` no link do card de contato pelo seu número de WhatsApp (DDI + DDD + número).
